@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Deborah 💕</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      overflow: hidden;
+      margin: 0;
+      padding-top: 120px;
+    }
+    h1 {
+      color: #b30059;
+      font-size: 40px;
+    }
+    p {
+      font-size: 18px;
+      color: #4d0026;
+    }
+    button {
+      font-size: 22px;
+      padding: 12px 28px;
+      margin: 20px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    #yes {
+      background: #ff3366;
+      color: white;
+    }
+    #no {
+      background: white;
+      color: #ff3366;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Deborah 💖</h1>
+  <p>Will you be my Valentine? 🌹</p>
+
+  <button id="yes" onclick="alert('I knew it 😍❤️ You just made my day, Deborah!')">
+    Yes 💕
+  </button>
+
+  <button id="no">No 🙃</button>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    function moveButton() {
+      noBtn.style.left = Math.random() * 80 + "vw";
+      noBtn.style.top = Math.random() * 80 + "vh";
+    }
+
+    noBtn.addEventListener("mouseover", moveButton);
+    noBtn.addEventListener("touchstart", moveButton);
+  </script>
+</body>
+</html>
